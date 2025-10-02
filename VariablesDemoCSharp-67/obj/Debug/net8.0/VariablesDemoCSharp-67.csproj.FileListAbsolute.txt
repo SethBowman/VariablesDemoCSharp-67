@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\bin\Debug\net8.0\VariablesDemoCSharp-67.exe
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\bin\Debug\net8.0\VariablesDemoCSharp-67.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\bin\Debug\net8.0\VariablesDemoCSharp-67.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\bin\Debug\net8.0\VariablesDemoCSharp-67.dll
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\bin\Debug\net8.0\VariablesDemoCSharp-67.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\obj\Debug\net8.0\VariablesDemoCSharp-67.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\obj\Debug\net8.0\VariablesDemoCSharp-67.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\obj\Debug\net8.0\VariablesDemoCSharp-67.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\obj\Debug\net8.0\VariablesDemoCSharp-67.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\obj\Debug\net8.0\VariablesDemoCSharp-67.dll
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\obj\Debug\net8.0\refint\VariablesDemoCSharp-67.dll
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\obj\Debug\net8.0\VariablesDemoCSharp-67.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\obj\Debug\net8.0\VariablesDemoCSharp-67.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\VariablesDemoCSharp-67\VariablesDemoCSharp-67\obj\Debug\net8.0\ref\VariablesDemoCSharp-67.dll
